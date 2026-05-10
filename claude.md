@@ -173,6 +173,12 @@ La explicación debe demostrar comprensión del artículo, presentarse de forma 
 - Antes de enviar un prompt debe validarse con la skill de @sills/prompt-master.md
 
 
+## Estilo de código Python — regla de compacidad
+
+- **Máximo 20 líneas de código por celda.** Si la lógica requiere más, dividir en metodos separadoss con propósito distinto, sin embargo hagamos codigo sencillo y especifico a la solicitud.
+- **Sin funciones helper locales** en las celdas del notebook. Usar bucles `for`, operaciones encadenadas de pandas y llamadas directas a la librería (matplotlib, sklearn, seaborn). El estilo de referencia es `proyectos_similares/air-quality.ipynb`.
+- Las constantes (listas de columnas, parámetros fijos) se definen al inicio de la celda en MAYÚSCULAS antes de cualquier lógica.
+
 ## Salida del codigo en python languaje
 - Tener presente que el nombramiento de metodos, variables y logica en python debe ser en español.
 - El nombre de las variables y metodos debe coincidir con el contexto, las buenas practicas indican que ellas mismas deben describir, el proceso efectuado.
