@@ -184,6 +184,7 @@ tecnicas_aprendizaje_01/
 ├── skills/
 │   └── references/
 │       └── advanced-patterns.md
+|   python-clean-code.md 
 ├── src/
 │   ├── Laboratorio_Actividad_1.ipynb.py       ← Proyecto de entrega
 ├── proyectos_similares/air-quality.ipynb      ← Proyectos de regresion lineal similares
