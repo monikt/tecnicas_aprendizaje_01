@@ -168,15 +168,20 @@ La explicación debe demostrar comprensión del artículo, presentarse de forma 
 ## Skills y referencias activas
 
 - Antes de generar cualquier código Python, lee y aplica las convenciones de: @skills/python-clean-code.md
-
 - Aplicar tono y estilo de @skills/estilo-escritura-usuario.md
-- Antes de enviar un prompt debe validarse con la skill de @sills/prompt-master.md
+- Antes de enviar un prompt debe validarse con la skill de @skills/prompt-master.md
+
+### Skill específica por tema
+
+- **Árboles de decisión**: Antes de generar cualquier código o explicación sobre `DecisionTreeRegressor`,
+  hiperparámetros, overfitting o comparativas, leer y aplicar: @skills/arboles-decision.md
+  La fuente de términos y definiciones es el PDF: `proyectos_similares/Arboles_decision/Tema 6_TAA.pdf`
 
 
 ## Estilo de código Python — regla de compacidad
 
 - **Máximo 20 líneas de código por celda.** Si la lógica requiere más, dividir en metodos separadoss con propósito distinto, sin embargo hagamos codigo sencillo y especifico a la solicitud.
-- **Sin funciones helper locales** en las celdas del notebook. Usar bucles `for`, operaciones encadenadas de pandas y llamadas directas a la librería (matplotlib, sklearn, seaborn). El estilo de referencia es `proyectos_similares/air-quality.ipynb`.
+- **Sin funciones helper locales** en las celdas del notebook. Usar bucles `for`, operaciones encadenadas de pandas y llamadas directas a la librería (matplotlib, sklearn, seaborn). El estilo de referencia es todos los proyectos python de la carpeta `proyectos_similares/*.ipynb`.
 - Las constantes (listas de columnas, parámetros fijos) se definen al inicio de la celda en MAYÚSCULAS antes de cualquier lógica.
 
 ## Salida del codigo en python languaje
